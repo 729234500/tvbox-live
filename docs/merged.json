@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
   "lives": [
     {
       "name": "初秋语•综合",
@@ -1259,6 +1259,31 @@
       }
     },
     {
+      "key": "drpy_js_ss直播",
+      "name": "ss直播",
+      "type": 3,
+      "api": "./js/ss直播.js",
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_Missav",
+      "name": "Missav",
+      "type": 3,
+      "api": "./js/Missav.js"
+    },
+    {
+      "key": "drpy_js_玩偶姐姐",
+      "name": "玩偶姐姐",
+      "type": 3,
+      "api": "./js/玩偶姐姐.js"
+    },
+    {
+      "key": "drpy_js_朱古力",
+      "name": "朱古力",
+      "type": 3,
+      "api": "./js/朱古力.js"
+    },
+    {
       "key": "155zy.com",
       "name": "♥155(直连)",
       "type": 1,
@@ -2025,5 +2050,5 @@
       }
     }
   ],
-  "name": "合并大单仓 · 138 站点"
+  "name": "合并大单仓 · 142 站点"
 }
