@@ -76,9 +76,8 @@
       "key": "drpy_js_磁力熊搜索",
       "name": "熊搜",
       "type": 3,
-      "api": "./lib/drpy2.min.js",
+      "api": "./js/cilixiong.js",
       "indexs": 1,
-      "ext": "./js/cilixiong.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1
@@ -219,14 +218,23 @@
       "key": "88js",
       "name": "88看球",
       "type": 3,
-      "api": "./lib/drpy.min.js",
-      "ext": "./js/88看球.js",
+      "api": "./js/88看球.js",
       "style": {
         "type": "list"
       },
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0
+    },
+    {
+      "key": "drpy_js_310直播",
+      "name": "310直播",
+      "type": 3,
+      "api": "./js/310直播.js",
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
     },
     {
       "key": "csp_XPath_企鹅体育",
@@ -947,6 +955,176 @@
       "ext": "./XBPQ/小白.json"
     },
     {
+      "key": "drpy_js_4KHDR",
+      "name": "4KHDR[js]",
+      "type": 3,
+      "api": "./js/4khdr.js",
+      "playerType": "1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_MP4US",
+      "name": "MP4电影[js]",
+      "type": 3,
+      "api": "./js/mp4us.js",
+      "playerType": "1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_电影港",
+      "name": "电影港[js]",
+      "type": 3,
+      "api": "./js/dygang.js",
+      "playerType": "1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_kuba",
+      "name": "酷吧[js]",
+      "type": 3,
+      "api": "./js/kuba.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_xb6v",
+      "name": "新版6v[js]",
+      "type": 3,
+      "api": "./js/xb6v.js",
+      "playerType": "1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_美剧迷p",
+      "name": "美剧迷[js]",
+      "type": 3,
+      "api": "./js/meijumi.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_ddys",
+      "name": "低端[js]",
+      "type": 3,
+      "api": "./js/ddys.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_libvio",
+      "name": "libvio[js]",
+      "type": 3,
+      "api": "./js/LIBVIO.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_tzfile",
+      "name": "团长[js]",
+      "type": 3,
+      "api": "./js/tzfile.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_dydhhy",
+      "name": "dydhhy[js]",
+      "type": 3,
+      "api": "./js/dydhhy.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_97tvs",
+      "name": "97tvs[js]",
+      "type": 3,
+      "api": "./js/97tvs.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_rrdyw",
+      "name": "rrdyw[js]",
+      "type": 3,
+      "api": "./js/rrdyw.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_校长影视",
+      "name": "校长[js]",
+      "type": 3,
+      "api": "./js/xzys.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_yyetsp",
+      "name": "人人搜[js]",
+      "type": 3,
+      "api": "./js/yyets.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_奇妙搜[夸]",
+      "name": "奇妙搜[js]",
+      "type": 3,
+      "api": "./js/qimiao.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_愛盤搜",
+      "name": "爱盘搜[js]",
+      "type": 3,
+      "api": "./js/aipanso.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_趣盤搜",
+      "name": "趣盘搜[js]",
+      "type": 3,
+      "api": "./js/funletu.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
+      "key": "drpy_js_meow",
+      "name": "meow搜[js]",
+      "type": 3,
+      "api": "./js/meow.js",
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 30
+    },
+    {
       "key": "push_quark",
       "name": "夸克推送",
       "type": 3,
@@ -1284,6 +1462,176 @@
       "api": "./js/朱古力.js"
     },
     {
+      "key": "drpy_js_91porn",
+      "name": "91porn",
+      "type": 3,
+      "api": "./js/91porn.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "drpy_js_xvideos",
+      "name": "Xvideos",
+      "type": 3,
+      "api": "./js/xvideos.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "drpy_js_pornhub",
+      "name": "Pornhub",
+      "type": 3,
+      "api": "./js/pornhub.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_久久瑟瑟",
+      "name": "久久瑟瑟",
+      "type": 3,
+      "api": "./py/久久瑟瑟.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_R星精选",
+      "name": "R星精选",
+      "type": 3,
+      "api": "./py/R星精选.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_ts7v",
+      "name": "ts7v",
+      "type": 3,
+      "api": "./py/ts7v.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_超短剧",
+      "name": "超短剧",
+      "type": 3,
+      "api": "./py/超短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_西瓜短剧",
+      "name": "西瓜短剧",
+      "type": 3,
+      "api": "./py/西瓜短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_咪咕AI",
+      "name": "咪咕AI",
+      "type": 3,
+      "api": "./py/咪咕AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_芒果AI",
+      "name": "芒果AI",
+      "type": 3,
+      "api": "./py/芒果AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_柚子短剧",
+      "name": "柚子短剧",
+      "type": 3,
+      "api": "./py/柚子短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_橙子短剧",
+      "name": "橙子短剧",
+      "type": 3,
+      "api": "./py/橙子短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_橙果短剧",
+      "name": "橙果短剧",
+      "type": 3,
+      "api": "./py/橙果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_黄桃短剧",
+      "name": "黄桃短剧",
+      "type": 3,
+      "api": "./py/黄桃短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_小钢炮",
+      "name": "小钢炮",
+      "type": 3,
+      "api": "./py/小钢炮.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_野果短剧",
+      "name": "野果短剧",
+      "type": 3,
+      "api": "./py/野果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
+      "key": "py_黄果",
+      "name": "黄果 • 短剧",
+      "type": 3,
+      "api": "./py/黄果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
       "key": "155zy.com",
       "name": "♥155(直连)",
       "type": 1,
@@ -1300,10 +1648,10 @@
       "filterable": 1
     },
     {
-      "key": "lebozy.com",
-      "name": "💕乐播(直连)",
+      "key": "aosikazy.com",
+      "name": "奥斯卡",
       "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
+      "api": "https://aosikazy.com/api.php/provide/vod/",
       "searchable": 1,
       "filterable": 1
     },
@@ -1372,12 +1720,30 @@
       "filterable": 1
     },
     {
-      "key": "lajiaozy.com",
-      "name": "辣椒(FQ)",
+      "key": "hongniuzy.com",
+      "name": "红牛",
       "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/?ac=list",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "filterable": 1
+    },
+    {
+      "key": "量子-2",
+      "name": "量子",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "非凡-2",
+      "name": "非凡",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "searchable": 1,
+      "changeable": 1
     },
     {
       "key": "ffzy.tv",
@@ -1401,44 +1767,35 @@
       "quickSearch": 1
     },
     {
-      "key": "wmcj8.com",
-      "name": "成人05",
-      "type": 0,
-      "api": "http://wmcj8.com/inc/sapi.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
-      "key": "apilj.com",
-      "name": "成人06",
+      "key": "ckzy.me",
+      "name": "CK资源",
       "type": 1,
-      "api": "http://apilj.com/api.php/provide/vod/at/json/",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "api": "https://ckzy.me/api.php/provide/vod/",
       "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
+      "filterable": 1
     },
     {
       "key": "91md.me",
-      "name": "成人07",
+      "name": "91麻豆",
       "type": 1,
       "api": "http://91md.me/api.php/provide/vod/",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "searchable": 1,
+      "recordable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "header": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
+      }
+    },
+    {
+      "key": "www.pgxdy.com",
+      "name": "黄AV",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
       "recordable": 0,
       "style": {
@@ -1483,24 +1840,8 @@
       }
     },
     {
-      "key": "afasu.com",
-      "name": "成人25",
-      "type": 0,
-      "api": "http://www.afasu.com/api/xml.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
       "key": "gdlsp.com",
-      "name": "成人19",
+      "name": "香奶儿",
       "type": 0,
       "api": "https://www.gdlsp.com/api/xml.php",
       "searchable": 1,
@@ -1516,7 +1857,7 @@
     },
     {
       "key": "msnii.com",
-      "name": "成人20",
+      "name": "美少女",
       "type": 0,
       "api": "https://www.msnii.com/api/xml.php",
       "searchable": 1,
@@ -1532,7 +1873,7 @@
     },
     {
       "key": "xrbsp.com",
-      "name": "成人21",
+      "name": "淫水机",
       "type": 0,
       "api": "https://www.xrbsp.com/api/xml.php",
       "searchable": 1,
@@ -1548,7 +1889,7 @@
     },
     {
       "key": "kxgav.com",
-      "name": "成人22",
+      "name": "白嫖",
       "type": 0,
       "api": "https://www.kxgav.com/api/xml.php",
       "searchable": 1,
@@ -1560,55 +1901,6 @@
       "header": {
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
         "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
-      "key": "lbapi9.com",
-      "name": "成人26",
-      "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
-      "key": "bt4.cc",
-      "name": "★91麻豆②(直连)",
-      "type": 1,
-      "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
-      "key": "lbapiby.com",
-      "name": "★AIvin(直连)",
-      "type": 0,
-      "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      }
-    },
-    {
-      "key": "pgxdy.com",
-      "name": "★黄AV(直连)",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
       }
     }
   ],
@@ -2050,5 +2342,5 @@
       }
     }
   ],
-  "name": "合并大单仓 · 142 站点"
+  "name": "合并大单仓 · 175 站点"
 }
