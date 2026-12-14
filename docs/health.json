@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T16:06:35.679420+08:00",
+  "updated": "2026-12-14T16:42:24.131037+08:00",
   "checked": 15,
-  "alive": 11,
-  "picked": 8,
+  "alive": 12,
+  "picked": 9,
   "merged": {
     "sites": 175,
     "from": [
@@ -24,7 +24,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 72,
+      "ms": 35,
       "discovered": false
     },
     {
@@ -37,7 +37,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 72,
+      "ms": 57,
       "discovered": false
     },
     {
@@ -50,7 +50,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 66,
+      "ms": 28,
       "discovered": false
     },
     {
@@ -63,7 +63,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 68,
+      "ms": 22,
       "discovered": false
     },
     {
@@ -76,7 +76,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 43,
+      "ms": 39,
       "discovered": false
     },
     {
@@ -89,20 +89,20 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 72,
+      "ms": 66,
       "discovered": false
     },
     {
       "name": "无名 fish",
       "url": "https://6800.kstore.vip/fish.json",
-      "kind": "?",
-      "sites": 0,
+      "kind": "single",
+      "sites": 99,
       "parses": 0,
-      "lives": 0,
-      "alive": false,
-      "reason": "HTTP 401",
+      "lives": 1,
+      "alive": true,
+      "reason": "",
       "note": "",
-      "ms": 471,
+      "ms": 735,
       "discovered": false
     },
     {
@@ -115,7 +115,7 @@
       "alive": false,
       "reason": "返回的是 HTML（不是配置）",
       "note": "",
-      "ms": 1325,
+      "ms": 1076,
       "discovered": false
     },
     {
@@ -128,7 +128,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 3745,
+      "ms": 2055,
       "discovered": false
     },
     {
@@ -141,7 +141,7 @@
       "alive": false,
       "reason": "多仓里没有有效子地址",
       "note": "",
-      "ms": 74,
+      "ms": 61,
       "discovered": true
     },
     {
@@ -154,7 +154,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 69,
+      "ms": 72,
       "discovered": true
     },
     {
@@ -180,7 +180,7 @@
       "alive": false,
       "reason": "依赖下载失败（HTTP 404）",
       "note": "",
-      "ms": 88,
+      "ms": 78,
       "discovered": true
     },
     {
@@ -193,7 +193,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 83,
+      "ms": 48,
       "discovered": true
     },
     {
@@ -206,7 +206,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 92,
+      "ms": 47,
       "discovered": true
     }
   ]
