@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:59:03.905203+08:00",
+  "updated": "2026-12-19T06:59:21.308079+08:00",
   "checked": 15,
   "alive": 12,
   "picked": 9,
@@ -10,9 +10,9 @@
       "tvbox/9918.json"
     ]
   },
-  "live_streams": 617,
+  "live_streams": 619,
   "live_channels": 412,
-  "live_multi_line": 83,
+  "live_multi_line": 84,
   "sources": [
     {
       "name": "饭太硬 0821",
@@ -24,7 +24,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 84,
+      "ms": 134,
       "discovered": false
     },
     {
@@ -37,20 +37,20 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 124,
+      "ms": 118,
       "discovered": false
     },
     {
       "name": "jsm 大合集",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "kind": "single",
-      "sites": 152,
+      "sites": 153,
       "parses": 8,
       "lives": 5,
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 92,
+      "ms": 103,
       "discovered": false
     },
     {
@@ -63,7 +63,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 278,
+      "ms": 92,
       "discovered": false
     },
     {
@@ -76,7 +76,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 83,
+      "ms": 123,
       "discovered": false
     },
     {
@@ -89,7 +89,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 133,
+      "ms": 114,
       "discovered": false
     },
     {
@@ -102,7 +102,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 685,
+      "ms": 643,
       "discovered": false
     },
     {
@@ -115,7 +115,7 @@
       "alive": false,
       "reason": "返回的是 HTML（不是配置）",
       "note": "",
-      "ms": 2010,
+      "ms": 1104,
       "discovered": false
     },
     {
@@ -128,7 +128,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 1697,
+      "ms": 1670,
       "discovered": false
     },
     {
@@ -141,7 +141,7 @@
       "alive": false,
       "reason": "多仓里没有有效子地址",
       "note": "",
-      "ms": 112,
+      "ms": 116,
       "discovered": true
     },
     {
@@ -154,7 +154,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 117,
+      "ms": 111,
       "discovered": true
     },
     {
@@ -167,7 +167,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 114,
+      "ms": 112,
       "discovered": true
     },
     {
@@ -180,7 +180,7 @@
       "alive": false,
       "reason": "依赖下载失败（HTTP 404）",
       "note": "",
-      "ms": 113,
+      "ms": 144,
       "discovered": true
     },
     {
@@ -193,7 +193,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 133,
+      "ms": 110,
       "discovered": true
     },
     {
@@ -206,7 +206,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 313,
+      "ms": 105,
       "discovered": true
     }
   ]
