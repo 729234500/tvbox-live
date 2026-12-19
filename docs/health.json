@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T06:59:21.308079+08:00",
+  "updated": "2026-12-20T06:28:18.371401+08:00",
   "checked": 15,
   "alive": 12,
   "picked": 9,
   "merged": {
-    "sites": 175,
+    "sites": 176,
     "from": [
       "tvbox/0825.json",
       "tvbox/9918.json"
@@ -24,7 +24,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 134,
+      "ms": 129,
       "discovered": false
     },
     {
@@ -37,7 +37,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 118,
+      "ms": 106,
       "discovered": false
     },
     {
@@ -50,7 +50,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 103,
+      "ms": 119,
       "discovered": false
     },
     {
@@ -63,7 +63,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 92,
+      "ms": 88,
       "discovered": false
     },
     {
@@ -76,7 +76,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 123,
+      "ms": 103,
       "discovered": false
     },
     {
@@ -89,7 +89,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 114,
+      "ms": 97,
       "discovered": false
     },
     {
@@ -102,7 +102,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 643,
+      "ms": 428,
       "discovered": false
     },
     {
@@ -115,7 +115,7 @@
       "alive": false,
       "reason": "返回的是 HTML（不是配置）",
       "note": "",
-      "ms": 1104,
+      "ms": 935,
       "discovered": false
     },
     {
@@ -128,7 +128,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 1670,
+      "ms": 1137,
       "discovered": false
     },
     {
@@ -141,7 +141,7 @@
       "alive": false,
       "reason": "多仓里没有有效子地址",
       "note": "",
-      "ms": 116,
+      "ms": 124,
       "discovered": true
     },
     {
@@ -154,7 +154,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 111,
+      "ms": 108,
       "discovered": true
     },
     {
@@ -167,7 +167,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 112,
+      "ms": 96,
       "discovered": true
     },
     {
@@ -180,33 +180,33 @@
       "alive": false,
       "reason": "依赖下载失败（HTTP 404）",
       "note": "",
-      "ms": 144,
+      "ms": 121,
       "discovered": true
     },
     {
       "name": "tvbox/9918.json",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
       "kind": "single",
-      "sites": 73,
+      "sites": 74,
       "parses": 0,
       "lives": 4,
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 110,
+      "ms": 98,
       "discovered": true
     },
     {
       "name": "tvbox/99188.json",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/99188.json",
       "kind": "single",
-      "sites": 73,
+      "sites": 74,
       "parses": 0,
       "lives": 4,
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 105,
+      "ms": 93,
       "discovered": true
     }
   ]

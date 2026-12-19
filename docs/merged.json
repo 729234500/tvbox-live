@@ -1444,6 +1444,16 @@
       "timeout": 30
     },
     {
+      "key": "py_36直播",
+      "name": "36直播",
+      "type": 3,
+      "api": "./py/36直播.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
       "key": "drpy_js_Missav",
       "name": "Missav",
       "type": 3,
@@ -2342,5 +2352,5 @@
       }
     }
   ],
-  "name": "合并大单仓 · 175 站点"
+  "name": "合并大单仓 · 176 站点"
 }
