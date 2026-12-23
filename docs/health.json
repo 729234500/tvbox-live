@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:55:45.699935+08:00",
+  "updated": "2026-12-24T07:49:09.005530+08:00",
   "checked": 15,
   "alive": 12,
   "picked": 9,
@@ -10,9 +10,9 @@
       "tvbox/9918.json"
     ]
   },
-  "live_streams": 622,
-  "live_channels": 415,
-  "live_multi_line": 84,
+  "live_streams": 621,
+  "live_channels": 414,
+  "live_multi_line": 85,
   "sources": [
     {
       "name": "饭太硬 0821",
@@ -24,7 +24,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 70,
+      "ms": 129,
       "discovered": false
     },
     {
@@ -37,7 +37,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 92,
+      "ms": 117,
       "discovered": false
     },
     {
@@ -50,7 +50,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 101,
+      "ms": 126,
       "discovered": false
     },
     {
@@ -63,7 +63,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 87,
+      "ms": 111,
       "discovered": false
     },
     {
@@ -76,7 +76,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 115,
+      "ms": 199,
       "discovered": false
     },
     {
@@ -89,7 +89,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 124,
+      "ms": 97,
       "discovered": false
     },
     {
@@ -102,7 +102,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 372,
+      "ms": 644,
       "discovered": false
     },
     {
@@ -115,7 +115,7 @@
       "alive": false,
       "reason": "返回的是 HTML（不是配置）",
       "note": "",
-      "ms": 840,
+      "ms": 1268,
       "discovered": false
     },
     {
@@ -128,7 +128,7 @@
       "alive": true,
       "reason": "",
       "note": "抽查 1/3 子仓可用",
-      "ms": 1212,
+      "ms": 1877,
       "discovered": false
     },
     {
@@ -141,7 +141,7 @@
       "alive": false,
       "reason": "多仓里没有有效子地址",
       "note": "",
-      "ms": 111,
+      "ms": 116,
       "discovered": true
     },
     {
@@ -154,7 +154,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 76,
+      "ms": 122,
       "discovered": true
     },
     {
@@ -167,7 +167,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 110,
+      "ms": 104,
       "discovered": true
     },
     {
@@ -180,7 +180,7 @@
       "alive": false,
       "reason": "依赖下载失败（HTTP 404）",
       "note": "",
-      "ms": 78,
+      "ms": 141,
       "discovered": true
     },
     {
@@ -193,7 +193,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 93,
+      "ms": 112,
       "discovered": true
     },
     {
@@ -206,7 +206,7 @@
       "alive": true,
       "reason": "",
       "note": "",
-      "ms": 87,
+      "ms": 196,
       "discovered": true
     }
   ]
